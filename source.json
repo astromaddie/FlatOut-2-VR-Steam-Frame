@@ -1,0 +1,7 @@
+{
+  "upstream": "https://github.com/antoxa2584x/flatout2-sw.git",
+  "base": "a89f73d64ab57c2c97ccbb4d31b5aa5b64bd7f21",
+  "port": "94a86f0a1b2469fe431fa4740542f1be8fc4990d",
+  "patch_sha256": "2607e7179797c06ee720a59fe6dc446bf9d508e86134c36ba24d8cf7dec92582",
+  "version": "0.1.0"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "flat",
+  "folder": "FlatOut2VR",
+  "title": "FlatOut 2 VR",
+  "inputs": {
+    "data": "your extracted Xbox game directory"
+  },
+  "tool": "SteamLinuxRuntime_4-arm64",
+  "extensions": [],
+  "local_build": true,
+  "executables": [
+    "fo2_recomp"
+  ],
+  "files": [
+    "fo2_recomp",
+    "lib/libSDL2-2.0.so.0",
+    "lib/libSDL3.so.0",
+    "lib/libcrypto.so.3",
+    "lib/libepoxy.so.0",
+    "lib/libopenxr_loader.so.1"
+  ],
+  "state_dirs": [
+    "."
+  ],
+  "required_files": [
+    "default.xbe",
+    "flatout2.bfs"
+  ],
+  "required_dirs": [
+    "Data"
+  ]
+}
